@@ -1,0 +1,61 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build and distribution
+dist/
+build/
+coverage/
+
+# Testing
+.nyc_output/
+
+# Cache
+.cache/
+.tmp/
+temp/
+
+# Runtime files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Uploads and generated files
+uploads/
+temp-uploads/
+
+# Database files
+*.sqlite
+*.db
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker overrides
+docker-compose.override.yml
+
+# Miscellaneous
+*.bak
+*.tmp
+*.orig
